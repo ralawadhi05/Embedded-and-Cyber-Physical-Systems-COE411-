@@ -119,7 +119,7 @@ Check the physical keypad's ribbon order against its pinout before wiring.
 
 ## Circuit diagram
 
-[Lab 3 Cirkit Designer drawing showing the Nucleo, keypad, and I2C LCD — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab3/circuit-diagram.png)
+[Lab 3 Cirkit Designer drawing showing the Nucleo, keypad, and I2C LCD — original evidence](images/lab3/circuit-diagram.png)
 
 *Figure 1. Complete Lab 3 keypad and LCD wiring diagram.*
 
@@ -216,25 +216,25 @@ After feedback, the input buffer and index must be reset so the next attempt beg
 
 ### GPIO settings
 
-[Lab 3 STM32CubeMX keypad GPIO configuration — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab3/gpio-configuration.png)
+[Lab 3 STM32CubeMX keypad GPIO configuration — original evidence](images/lab3/gpio-configuration.png)
 
 *Figure 2. Lab 3 GPIO setup for keypad rows and columns.*
 
 ### I²C pin configuration
 
-[Lab 3 STM32CubeMX I2C GPIO configuration — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab3/i2c-gpio-configuration.png)
+[Lab 3 STM32CubeMX I2C GPIO configuration — original evidence](images/lab3/i2c-gpio-configuration.png)
 
 *Figure 3. I²C pins used for the LCD connection.*
 
 ### I²C parameters
 
-[Lab 3 STM32CubeMX I2C parameters — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab3/i2c-parameters.png)
+[Lab 3 STM32CubeMX I2C parameters — original evidence](images/lab3/i2c-parameters.png)
 
 *Figure 4. I2C1 peripheral settings in STM32CubeMX.*
 
 ### Physical assembly
 
-[Lab 3 physical Nucleo board connected to keypad and LCD — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab3/working-system.jpeg)
+[Lab 3 physical Nucleo board connected to keypad and LCD — original evidence](images/lab3/working-system.jpeg)
 
 *Figure 5. Lab 3 physical board, keypad, and display. 
 # Lab 4: timers and PWM
@@ -289,7 +289,7 @@ A press connects PB0 to ground and reads `GPIO_PIN_RESET`.
 
 ## Circuit diagram
 
-[Lab 4 circuit drawing showing Nucleo RGB LED passive buzzer and button — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab4/circuit-diagram.png)
+[Lab 4 circuit drawing showing Nucleo RGB LED passive buzzer and button — original evidence](images/lab4/circuit-diagram.png)
 
 *Figure 6. Complete Lab 4 PWM light and sound hardware drawing.*
 
@@ -412,25 +412,25 @@ The program should avoid retriggering continuously while the button remains held
 
 ### GPIO and pin selection
 
-[Lab 4 STM32CubeMX GPIO and pinout configuration — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab4/gpio-configuration.png)
+[Lab 4 STM32CubeMX GPIO and pinout configuration — original evidence](images/lab4/gpio-configuration.png)
 
 *Figure 7. Lab 4 GPIO and peripheral pin selection.*
 
 ### TIM1 PWM configuration
 
-[Lab 4 STM32CubeMX TIM1 PWM settings — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab4/tim1-configuration.png)
+[Lab 4 STM32CubeMX TIM1 PWM settings — original evidence](images/lab4/tim1-configuration.png)
 
 *Figure 8. TIM1 setup for the three RGB LED PWM channels.*
 
 ### TIM3 PWM configuration
 
-[Lab 4 STM32CubeMX TIM3 PWM settings — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab4/tim3-configuration.png)
+[Lab 4 STM32CubeMX TIM3 PWM settings — original evidence](images/lab4/tim3-configuration.png)
 
 *Figure 9. TIM3 setup for the passive buzzer PWM channel.*
 
 ### Physical assembly
 
-[Lab 4 physical STM32 setup with RGB LED buzzer and push button — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-2-group-8/blob/master/images/lab4/working-system.jpeg)
+[Lab 4 physical STM32 setup with RGB LED buzzer and push button — original evidence](images/lab4/working-system.jpeg)
 
 *Figure 10. Lab 4 assembled board, RGB module, buzzer, and button.*
 
@@ -467,4 +467,4 @@ The program should avoid retriggering continuously while the button remains held
 
 
 ---
-Portfolio copy of the original group documentation. Student IDs and grading headers removed. Evidence links point to the original private classroom repository; access is required. Original report limitations remain applicable.
+Original collaborative engineering documentation with locally hosted experimental evidence. Student identifiers and grading headers were removed from the report text.
