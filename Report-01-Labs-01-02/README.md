@@ -187,10 +187,10 @@ The USB connection supplies power and provides the programming and virtual seria
 
 
 #### Experiment 1 — LED blinking
-[Board photo, LED off — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab1/exp1_led_off.jpg)
+[Board photo, LED off — original evidence](images/lab1/exp1_led_off.jpg)
 
 #### Experiment 2 — Pushbutton controlling the LED
-[Board photo with button pressed — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab1/exp2_button_pressed.jpg)
+[Board photo with button pressed — original evidence](images/lab1/exp2_button_pressed.jpg)
 
 ### Screenshots
 
@@ -200,7 +200,7 @@ The COM port number is specific to the connected computer and may differ when th
 
 
 #### Experiment 3 — USART2 output in Tera Term
-[Our Tera Term output displaying Mariam, Rouda, Joory — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab1/exp3_uart_output.png)
+[Our Tera Term output displaying Mariam, Rouda, Joory — original evidence](images/lab1/exp3_uart_output.png)
 
 ---
 
@@ -255,7 +255,7 @@ The drawing is an overview of the intended connections. The photographs in the S
 
 The supplied Cirkit Designer diagram connects joystick X to PA0, joystick Y to PA1, the joystick switch to PB6, and the photoresistor analog output to PA4. The sensors use 3.3 V and share ground with the board.
 
-[Our Cirkit Designer diagram — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/circuit_diagram.png)
+[Our Cirkit Designer diagram — original evidence](images/lab2/circuit_diagram.png)
 
 ### CubeMX (.ioc file) screenshots showing all relevant configurations
 
@@ -286,17 +286,17 @@ USART2 provides the text output used in both laboratory activities. Its baud rat
 The printed labels help distinguish the data fields. In Part C, the labels identify the joystick axes and the light sensor. In Part D, they identify the light reading, threshold, and monitor state. These labels make it possible to interpret a sequence of numeric values without confusing one sensor with another.
 
 #### GPIO configuration
-[Our GPIO configuration — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/cubemx_gpio.png)
+[Our GPIO configuration — original evidence](images/lab2/cubemx_gpio.png)
 
 #### ADC1 channels and parameters
 ADC1 is configured for 12-bit resolution and single conversion; the pinout shows PA0, PA1 and PA4 as ADC inputs.
 
-[Our ADC1 configuration — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/cubemx_adc1.png)
+[Our ADC1 configuration — original evidence](images/lab2/cubemx_adc1.png)
 
 #### USART2 configuration
 USART2 is configured for 115200 baud, 8 data bits, no parity and one stop bit.
 
-[Our USART2 configuration — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/cubemx_usart2.png)
+[Our USART2 configuration — original evidence](images/lab2/cubemx_usart2.png)
 
 ### Key Code Segments
 
@@ -308,12 +308,12 @@ The Part C screenshot establishes that the program successfully displayed X, Y, 
 #### Part C — Reading multiple ADC channels
 The captured serial output displays X, Y and LIGHT readings. **Add the group’s actual Part C source code here before submission.** The UART screenshot documents the measured ADC readings.
 
-[Our Part C UART output — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/uart_adc.png)
+[Our Part C UART output — original evidence](images/lab2/uart_adc.png)
 
 #### Part D — Interactive monitor
 The supplied output displays the light reading, threshold, and armed state. **Add the group’s actual Part D source code here before submission.** The UART screenshot documents the measured values and armed state.
 
-[Our monitor UART output — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/uart_monitor.png)
+[Our monitor UART output — original evidence](images/lab2/uart_monitor.png)
 
 #### Refinement 1 — Debouncing
 Debouncing prevents one physical switch press from registering as multiple toggles due to contact bounce. Include the actual debounce implementation if completed; no original refinement code was supplied here.
@@ -341,7 +341,7 @@ The measured-value column below is copied from our group's submitted measurement
 | Photoresistor covered | 4095 | 3970 |
 | Photoresistor with phone flashlight | 0 | 2779 |
 
-[Our Checkpoint 1 measurement table — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/checkpoint1_table.png)
+[Our Checkpoint 1 measurement table — original evidence](images/lab2/checkpoint1_table.png)
 
 #### Sensor-direction statement
 
@@ -371,12 +371,12 @@ The second capture documents the interactive monitor's serial display. It shows 
 
 
 #### Checkpoint 1 — joystick and light readings
-[Our serial output with X, Y and LIGHT — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/uart_adc.png)
+[Our serial output with X, Y and LIGHT — original evidence](images/lab2/uart_adc.png)
 
 #### Part D — the monitor running
 The captured display shows LIGHT approximately 3121–3147, THRESHOLD approximately 469–473, and STATE = 1. **ALARM is not visible in this screenshot**; a screenshot containing all four required labels should be added if available.
 
-[Our monitor UART screenshot — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/uart_monitor.png)
+[Our monitor UART screenshot — original evidence](images/lab2/uart_monitor.png)
 
 ### System Photo
 
@@ -384,11 +384,11 @@ The system photographs show the Nucleo board connected by USB, the breadboard, t
 
 The LED-on and LED-off photographs document two visible output states. Because a still image captures only one moment, it does not show the timing of the state transition or independently prove the precise threshold comparison. The UART screenshot and the source code are complementary evidence for those details.
 
-[Our connected joystick, photoresistor, breadboard and Nucleo board — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/working_system.jpg)
+[Our connected joystick, photoresistor, breadboard and Nucleo board — original evidence](images/lab2/working_system.jpg)
 
 | LED on demonstration | LED off demonstration |
 |---|---|
-| [Our LED-on setup photo — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/led_on.jpg) | [Our LED-off setup photo — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report-1-group-11/blob/main/images/lab2/led_off.jpg) |
+| [Our LED-on setup photo — original evidence](images/lab2/led_on.jpg) | [Our LED-off setup photo — original evidence](images/lab2/led_off.jpg) |
 
 ### How debouncing and hysteresis improve reliability
 
@@ -406,4 +406,4 @@ Debouncing helps a single press of the joystick switch change the armed state on
 
 
 ---
-Portfolio copy of the original group documentation. Student IDs and grading headers removed. Evidence links point to the original private classroom repository; access is required. Original report limitations remain applicable.
+Original collaborative engineering documentation with locally hosted experimental evidence. Student identifiers and grading headers were removed from the report text.
