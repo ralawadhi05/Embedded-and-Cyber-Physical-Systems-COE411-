@@ -51,7 +51,7 @@ We configured the NodeMCU as a Wi-Fi station in Arduino IDE and used the serial 
 
 #### Evidence: Wi-Fi IP and signal strength
 
-[NodeMCU serial monitor showing Wi-Fi IP and RSSI — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab8-wifi-ip-rssi.png)
+[NodeMCU serial monitor showing Wi-Fi IP and RSSI — original evidence](images/lab8-wifi-ip-rssi.png)
 
 The captured serial monitor shows repeated IP/RSSI output, supporting that the NodeMCU was connected to a Wi-Fi network during this test. This by itself does not verify MQTT broker connectivity.
 
@@ -66,13 +66,13 @@ The topics visible in the submitted MQTTX screenshot use the group path:
 
 #### Evidence: MQTTX received counter values
 
-[MQTTX client showing received counter messages — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab8-mqttx-counter.png)
+[MQTTX client showing received counter messages — original evidence](images/lab8-mqttx-counter.png)
 
 The screenshot shows consecutive counter messages in the MQTTX client, supporting successful receipt through the broker.
 
 #### Evidence: NodeMCU publishing counter values
 
-[Arduino Serial Monitor showing published counters — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab8-serial-published-counter.png)
+[Arduino Serial Monitor showing published counters — original evidence](images/lab8-serial-published-counter.png)
 
 The serial output shows consecutive `Published:` values. Together with MQTTX reception, this demonstrates the counter publish-and-subscribe path. A successful local `publish()` call alone would not guarantee delivery to a subscriber.
 
@@ -101,7 +101,7 @@ Both boards are powered separately through USB. The UART uses **9600 baud, 8N1**
 
 #### Evidence: hardware assembly
 
-[NodeMCU and STM32 hardware setup — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab8-system-hardware.png)
+[NodeMCU and STM32 hardware setup — original evidence](images/lab8-system-hardware.png)
 
 The submitted photo shows both development boards in the assembled setup. The handout calls for a live demonstration of ON/OFF control, but the embedded screenshots do not independently establish the final LED response to every command.
 
@@ -125,9 +125,9 @@ This lab helped us connect the concepts of wireless messaging and embedded real-
 
 #### Additional photographic evidence
 
-[Lab 8 additional evidence — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab8-additional-evidence.png)
+[Lab 8 additional evidence — original evidence](images/lab8-additional-evidence.png)
 
-[Lab 8 additional screenshot — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab8-additional-screenshot.png)
+[Lab 8 additional screenshot — original evidence](images/lab8-additional-screenshot.png)
 
 ---
 
@@ -189,7 +189,7 @@ The handout instructs us to begin with `SEND_UART = false` for camera-only testi
 
 #### Evidence: live inference output
 
-[XIAO serial monitor with live gesture predictions and confidence values — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab9-live-predictions.png)
+[XIAO serial monitor with live gesture predictions and confidence values — original evidence](images/lab9-live-predictions.png)
 
 The screenshot contains repeated predictions and confidence values. Some observed scores are below the later LED activation threshold of **0.80**, so a displayed classification does not automatically imply an LED action. The screenshot alone does not establish a measured overall model accuracy.
 
@@ -222,15 +222,15 @@ These lines illustrate the prescribed message format and are **not claimed as me
 
 **PALM**
 
-[Debugger and serial monitor showing PALM gesture — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab9-debugger-palm.png)
+[Debugger and serial monitor showing PALM gesture — original evidence](images/lab9-debugger-palm.png)
 
 **FIST**
 
-[Debugger and serial monitor showing FIST gesture — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab9-debugger-fist.png)
+[Debugger and serial monitor showing FIST gesture — original evidence](images/lab9-debugger-fist.png)
 
 **SCISSORS**
 
-[Debugger and serial monitor showing SCISSORS gesture — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab9-debugger-scissors.png)
+[Debugger and serial monitor showing SCISSORS gesture — original evidence](images/lab9-debugger-scissors.png)
 
 These embedded screenshots document gesture messages in the serial monitor alongside debugger views of the STM32 gesture variable.
 
@@ -260,11 +260,11 @@ The handout also lists uncertainty, communication loss, and response time as tes
 
 #### Evidence: TIM3 configuration
 
-[STM32CubeMX TIM3 PWM configuration screenshot — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab9-cubemx-tim3.png)
+[STM32CubeMX TIM3 PWM configuration screenshot — original evidence](images/lab9-cubemx-tim3.png)
 
 #### Evidence: hardware setup
 
-[XIAO and STM32 hardware setup — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-coe411-02-report-4-group-8/blob/main/images/lab9-system-hardware.png)
+[XIAO and STM32 hardware setup — original evidence](images/lab9-system-hardware.png)
 
 The submitted photo shows the connected development boards and RGB LED hardware. The screenshots support the presence of the setup, but they do not independently verify all four final LED states or a measured response time.
 
@@ -300,4 +300,4 @@ Every image below exists in the single `images/` folder. The same relative paths
 
 
 ---
-Portfolio copy of the original group documentation. Student IDs and grading headers removed. Evidence links point to the original private classroom repository; access is required. Original report limitations remain applicable.
+Original collaborative engineering documentation with locally hosted experimental evidence. Student identifiers and grading headers were removed from the report text.
