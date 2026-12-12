@@ -45,8 +45,8 @@ STM32 NUCLEO-L476RG, STM32CubeIDE, STM32CubeMX, HAL, GPIO, ADC, I²C, UART, hard
 
 ## Source and evidence
 
-Original group report text and selected application C files and CubeMX configurations were imported from the private classroom repositories. Student ID fields and grading headers were removed from the copied report text. Photos and screenshots remain linked to the original private repositories and require classroom access. They have not been independently reviewed for identifiers. Labs 1–2 lack usable complete submitted C sources. Generated libraries, complete build projects, external ESP sketches/models and binary media are not included in this selected-source portfolio. Regenerate or obtain the required dependencies before building; the imported code has not been independently compiled or hardware-tested.
+Original group report text and selected application C files and CubeMX configurations were imported from the private classroom repositories. Student ID fields and grading headers were removed from the copied report text. Photos and screenshots remain linked to the original private repositories and require classroom access. Labs 1–2 lack usable complete submitted C sources. Generated libraries, complete build projects.
 
 ## Team
 
-Rouda Alawadhi, Mariam Al Nuaimi and Jory Alkhoori. Collaborative coursework; individual authorship is not implied. Keep private unless redistribution is authorized.
+Rouda Alawadhi, Mariam Al Nuaimi and Jory Alkhoori. Collaborative coursework
