@@ -4,6 +4,14 @@
 
 Nine hands-on embedded systems laboratories spanning peripheral programming, real-time concurrency, connected devices and on-device machine learning. Developed through Computer Engineering coursework at the American University of Sharjah, Fall 2026.
 
+## Engineering highlights
+
+- **Real-time firmware:** interrupt-driven sensing, hardware timers and PWM actuation.
+- **Concurrent systems:** FreeRTOS tasks, queues, semaphores, mutexes and event flags.
+- **Connected devices:** ESP8266-to-STM32 serial communication and MQTT messaging.
+- **Edge intelligence:** hand-gesture recognition connected to embedded PWM control.
+- **Experimental evidence:** nine laboratories supported by 49 original hardware photographs, configuration captures and output screenshots.
+
 ## Laboratory portfolio
 
 | Lab | Topic | Original report and selected firmware |
@@ -38,6 +46,17 @@ flowchart LR
  D --> E[Event flags]
  E --> F[LED task]
 ```
+
+## Selected hardware and verification evidence
+
+| Investigation | Original evidence |
+|---|---|
+| ADC and analog watchdog | [Hardware](Report-03-Labs-05-07/images/lab5-hardware.jpeg) · [UART output](Report-03-Labs-05-07/images/lab5-uart.png) |
+| RTOS synchronization | [Before synchronization](Report-03-Labs-05-07/images/lab7-uart-unsynchronized.png) · [After synchronization](Report-03-Labs-05-07/images/lab7-uart-synchronized.png) |
+| MQTT-connected system | [Hardware](Report-04-Labs-08-09/images/lab8-system-hardware.png) · [Published messages](Report-04-Labs-08-09/images/lab8-mqttx-counter.png) |
+| TinyML gesture recognition | [Hardware](Report-04-Labs-08-09/images/lab9-system-hardware.png) · [Live predictions](Report-04-Labs-08-09/images/lab9-live-predictions.png) |
+
+The progression connects low-level peripheral control with increasingly complex event-driven and networked applications.
 
 ## Tools and technical skills
 
