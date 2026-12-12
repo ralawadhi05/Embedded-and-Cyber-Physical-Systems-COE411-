@@ -46,31 +46,31 @@ The microphone digital DO signal is not used for the ADC Analog Watchdog experim
 
 ### Lab 5 Cirkit Designer wiring diagram
 
-[Lab 5 Cirkit Designer wiring diagram — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab5-circuit.png)
+[Lab 5 Cirkit Designer wiring diagram — original evidence](images/lab5-circuit.png)
 
 *Lab 5 Cirkit Designer wiring diagram.*
 
 ### Lab 5 ADC1 Analog Watchdog configuration
 
-[Lab 5 ADC1 Analog Watchdog configuration — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab5-adc.png)
+[Lab 5 ADC1 Analog Watchdog configuration — original evidence](images/lab5-adc.png)
 
 *Lab 5 ADC1 Analog Watchdog configuration.*
 
 ### Lab 5 NVIC interrupt configuration
 
-[Lab 5 NVIC interrupt configuration — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab5-nvic.png)
+[Lab 5 NVIC interrupt configuration — original evidence](images/lab5-nvic.png)
 
 *Lab 5 NVIC interrupt configuration.*
 
 ### Lab 5 observed UART terminal output
 
-[Lab 5 observed UART terminal output — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab5-uart.png)
+[Lab 5 observed UART terminal output — original evidence](images/lab5-uart.png)
 
 *Lab 5 observed UART terminal output.*
 
 ### Lab 5 assembled hardware
 
-[Lab 5 assembled hardware — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab5-hardware.jpeg)
+[Lab 5 assembled hardware — original evidence](images/lab5-hardware.jpeg)
 
 *Lab 5 assembled hardware.*
 
@@ -155,7 +155,7 @@ Two queues (`lcdQueue` and `ledQueue`) each hold 10 `uint32_t` values. The butto
 
 ### Lab 6 Experiment 2 — physical demonstration
 
-[Lab 6 Experiment 2 hardware, LCD Count: 23 — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab6-lcd.jpeg)
+[Lab 6 Experiment 2 hardware, LCD Count: 23 — original evidence](images/lab6-lcd.jpeg)
 
 
 ### Experiment 2 — discussion question
@@ -199,7 +199,7 @@ Two normal-priority tasks are used: `countdownTask` sends the countdown messages
 
 #### Part A — UART output without synchronization
 
-[Lab 7 UART output before synchronization — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab7-uart-unsynchronized.png)
+[Lab 7 UART output before synchronization — original evidence](images/lab7-uart-unsynchronized.png)
 
 *UART capture showing the countdown and launch messages in the unsynchronized run.*
 
@@ -217,17 +217,17 @@ osSemaphoreAcquire(launchSemaphoreHandle, osWaitForever);
 
 The countdown releases the semaphore after completing its sequence, and the launch task waits for the signal before printing `LAUNCH!`.
 
-[Lab 7 FreeRTOS configuration parameters — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab7-freertos-settings.png)
+[Lab 7 FreeRTOS configuration parameters — original evidence](images/lab7-freertos-settings.png)
 
 *FreeRTOS CMSIS_V2 configuration and kernel parameters.*
 
-[Lab 7 binary launch semaphore — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab7-launch-semaphore.png)
+[Lab 7 binary launch semaphore — original evidence](images/lab7-launch-semaphore.png)
 
 *STM32CubeMX binary semaphore configuration for `launchSemaphore` (the screenshot displays the state as Available).*
 
 #### Part B — UART output after synchronization
 
-[Lab 7 synchronized UART output — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab7-uart-synchronized.png)
+[Lab 7 synchronized UART output — original evidence](images/lab7-uart-synchronized.png)
 
 *Serial output showing countdown sequences and `LAUNCH!` messages.*
 
@@ -262,7 +262,7 @@ The hardware photographs show the STM32 Nucleo board, breadboard, servo, and jum
 
 With an 80 MHz timer input clock, the prescaler gives a 1 MHz counter tick and a 20 ms PWM period (50 Hz). The 1500 µs pulse is the nominal midpoint/neutral command; the servo's response depends on whether it is positional or continuous-rotation.
 
-[Lab 7 TIM2 PWM parameters — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab7-tim2-pwm.png)
+[Lab 7 TIM2 PWM parameters — original evidence](images/lab7-tim2-pwm.png)
 
 *TIM2 Channel 1 PWM configuration, including prescaler, counter period, and pulse value.*
 
@@ -280,17 +280,17 @@ osDelay(500);
 
 The code below summarizes the mutex acquisition and release sequence.
 
-[Lab 7 servo mutex configuration — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab7-servo-mutex.png)
+[Lab 7 servo mutex configuration — original evidence](images/lab7-servo-mutex.png)
 
 *FreeRTOS mutex list showing `servoMutex`.*
 
 #### Physical hardware evidence
 
-[Lab 7 STM32 and breadboard servo setup — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab7-servo-hardware-1.png)
+[Lab 7 STM32 and breadboard servo setup — original evidence](images/lab7-servo-hardware-1.png)
 
 *STM32 Nucleo board, breadboard, jumper wiring, and power setup.*
 
-[Lab 7 connected servo motor — original evidence](https://github.com/COE411-Fall2026/coe411l-02-fall-2026-s2-report3-group-8/blob/main/images/lab7-servo-hardware-2.png)
+[Lab 7 connected servo motor — original evidence](images/lab7-servo-hardware-2.png)
 
 *Servo motor, cable, breadboard, and STM32 setup.*
 
@@ -315,4 +315,4 @@ The binary semaphore signals that a countdown has completed; it coordinates an e
 
 
 ---
-Portfolio copy of the original group documentation. Student IDs and grading headers removed. Evidence links point to the original private classroom repository; access is required. Original report limitations remain applicable.
+Original collaborative engineering documentation with locally hosted experimental evidence. Student identifiers and grading headers were removed from the report text.
