@@ -2,7 +2,7 @@
 
 **STM32 | C/C++ | FreeRTOS | IoT | TinyML**
 
-A portfolio of nine embedded systems laboratories completed at the American University of Sharjah, Fall 2026.
+Nine hands-on embedded systems laboratories spanning peripheral programming, real-time concurrency, connected devices and on-device machine learning. Developed through Computer Engineering coursework at the American University of Sharjah, Fall 2026.
 
 ## Laboratory portfolio
 
@@ -43,10 +43,16 @@ flowchart LR
 
 STM32 NUCLEO-L476RG, STM32CubeIDE, STM32CubeMX, HAL, GPIO, ADC, I²C, UART, hardware timers, PWM, EXTI, FreeRTOS, CMSIS-RTOS v2, queues, semaphores, mutexes, ESP8266, MQTT, and TinyML.
 
-## Source and evidence
+## Original engineering evidence
 
-Original group report text and selected application C files and CubeMX configurations were imported from the private classroom repositories. Student ID fields and grading headers were removed from the copied report text. Photos and screenshots remain linked to the original private repositories and require classroom access. Labs 1–2 lack usable complete submitted C sources. Generated libraries, complete build projects.
+Explore the four report collections for technical explanations, application firmware, CubeMX configurations and 49 original photographs and screenshots. Evidence includes circuit layouts, hardware demonstrations, serial output, RTOS configuration and gesture recognition results.
+
+![STM32 hardware](Report-02-Labs-03-04/images/lab3/working-system.jpeg)
+
+![TinyML predictions](Report-04-Labs-08-09/images/lab9-live-predictions.png)
+
+For firmware review, the C application files and `.ioc` configurations document the peripheral and task implementations; full projects use STM32CubeIDE and the appropriate HAL and RTOS libraries.
 
 ## Team
 
-Rouda Alawadhi, Mariam Al Nuaimi and Jory Alkhoori. Collaborative coursework
+Rouda Alawadhi, Mariam Al Nuaimi and Jory Alkhoori. Collaborative engineering laboratory work.
