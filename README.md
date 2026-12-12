@@ -1,8 +1,8 @@
 # Embedded & Cyber-Physical Systems — COE411
 
-**STM32 | C/C++ | FreeRTOS | IoT | TinyML | Robotics**
+**STM32 | C/C++ | FreeRTOS | IoT | TinyML**
 
-A portfolio of nine embedded systems laboratories and a two-wheel self-balancing robot project completed at the American University of Sharjah, Fall 2026.
+A portfolio of nine embedded systems laboratories completed at the American University of Sharjah, Fall 2026.
 
 ## Laboratory portfolio
 
@@ -39,37 +39,13 @@ flowchart LR
  E --> F[LED task]
 ```
 
-## Capstone laboratory project — Self-Balancing Robot
-
-[Project documentation and original Arduino/STM32 firmware](Self-Balancing-Robot/)
-
-A two-wheel robotic platform using MPU6050 motion sensing, complementary filtering, feedback control, motor PWM and FreeRTOS scheduling. The submitted project describes a 5 ms balancing task and a 200 ms telemetry task communicating through a single-element queue.
-
-```mermaid
-flowchart LR
- A[MPU6050] --> B[Complementary filter]
- B --> C[Feedback controller]
- C --> D[Motor driver]
- D --> E[Wheels and robot motion]
- E --> A
- C --> F[Telemetry mailbox]
- F --> G[Serial telemetry]
-```
-
-| Task | Period | Priority |
-|---|---|---|
-| Balancing | 5 ms | 3 |
-| Telemetry | 200 ms | 1 |
-
-These are configured task periods, not independently measured timing guarantees. Obstacle detection is a proposed extension, not a verified implemented capability.
-
 ## Tools and technical skills
 
-STM32 NUCLEO-L476RG, STM32CubeIDE, STM32CubeMX, HAL, GPIO, ADC, I²C, UART, hardware timers, PWM, EXTI, FreeRTOS, CMSIS-RTOS v2, queues, semaphores, mutexes, ESP8266, MQTT, TinyML, MPU6050 and feedback control.
+STM32 NUCLEO-L476RG, STM32CubeIDE, STM32CubeMX, HAL, GPIO, ADC, I²C, UART, hardware timers, PWM, EXTI, FreeRTOS, CMSIS-RTOS v2, queues, semaphores, mutexes, ESP8266, MQTT, and TinyML.
 
 ## Source and evidence
 
-Original group report text and selected application C files, CubeMX configurations and robot firmware were imported from the private classroom repositories. Student ID fields and grading headers were removed from the copied report text. Photos and screenshots remain linked to the original private repositories and require classroom access. They have not been independently reviewed for identifiers. Labs 1–2 lack usable complete submitted C sources. Generated libraries, complete build projects, external ESP sketches/models and binary media are not included in this selected-source portfolio. Regenerate or obtain the required dependencies before building; the imported code has not been independently compiled or hardware-tested.
+Original group report text and selected application C files and CubeMX configurations were imported from the private classroom repositories. Student ID fields and grading headers were removed from the copied report text. Photos and screenshots remain linked to the original private repositories and require classroom access. They have not been independently reviewed for identifiers. Labs 1–2 lack usable complete submitted C sources. Generated libraries, complete build projects, external ESP sketches/models and binary media are not included in this selected-source portfolio. Regenerate or obtain the required dependencies before building; the imported code has not been independently compiled or hardware-tested.
 
 ## Team
 
